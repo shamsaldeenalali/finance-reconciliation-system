@@ -1,5 +1,5 @@
 # Finance Reconciliation System
-
+[![Finance System Tests](https://github.com/shamsaldeenalali/finance-reconciliation-system/actions/workflows/tests.yml/badge.svg)](https://github.com/shamsaldeenalali/finance-reconciliation-system/actions/workflows/tests.yml)
 **Business Systems Analysis | Financial Operations | Data Validation**
 
 A portfolio case study inspired by my work as an Information Systems Analyst in the travel services sector. The original internal solution uses WordPress/PHP; this public repository presents a sanitized business analysis and an independent Python/SQLite demonstration of reconciliation rules.
