@@ -1,0 +1,4 @@
+transaction_id,wallet_id,amount,currency
+DEMO-001,WALLET-A,100.00,SAR
+DEMO-002,WALLET-A,-25.00,SAR
+DEMO-003,WALLET-B,40.00,SAR
